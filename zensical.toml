@@ -1,0 +1,105 @@
+[project]
+site_name = "Despliegue de Aplicaciones Web"
+site_description = "Apuntes y materiales docentes de Despliegue de Aplicaciones Web (2.º DAW)"
+site_url = "https://migueltomasamat.github.io/materiales-daweb/"
+copyright = "Despliegue de Aplicaciones Web (2.º DAW) · Versión 1.0.0"
+
+repo_url = "https://github.com/migueltomasamat/materiales-daweb"
+repo_name = "migueltomasamat/materiales-daweb"
+edit_uri = "edit/main/docs/"
+
+nav = [
+  { "Inicio" = "index.md" },
+  { "Guía del módulo" = "guia/index.md" },
+  { "Temario" = [
+    "temario/index.md",
+    { "UD1. Arquitecturas web y contenedores" = "temario/ud01/index.md" },
+    { "UD2. Administración avanzada de servidores web" = "temario/ud02/index.md" },
+    { "UD3. Servidores de aplicaciones y despliegue" = "temario/ud03/index.md" },
+    { "UD4. Servicios de transferencia de archivos" = "temario/ud04/index.md" },
+    { "UD5. Servicios de red: DNS y directorio LDAP" = "temario/ud05/index.md" },
+    { "UD6. Documentación técnica, Git y CI/CD" = "temario/ud06/index.md" },
+  ] },
+  { "Ejercicios" = [
+    "ejercicios/index.md",
+    { "Boletín UD1" = "ejercicios/ud01.md" },
+    { "Boletín UD2" = "ejercicios/ud02.md" },
+    { "Boletín UD3" = "ejercicios/ud03.md" },
+    { "Boletín UD4" = "ejercicios/ud04.md" },
+    { "Boletín UD5" = "ejercicios/ud05.md" },
+    { "Boletín UD6" = "ejercicios/ud06.md" },
+  ] },
+  { "Recursos" = [
+    "recursos/index.md",
+    { "Manuales adicionales" = "recursos/manuales/index.md" },
+    { "Vídeos explicativos" = "recursos/videos.md" },
+    { "Bibliografía del módulo" = "recursos/bibliografia/index.md" },
+    { "Referencias" = "recursos/referencias.md" },
+    { "Enlaces interesantes" = "recursos/enlaces.md" },
+  ] },
+]
+
+extra_css = ["stylesheets/extra.css"]
+extra_javascript = [
+  "javascripts/criterios-filter.js",
+  "javascripts/anatomy-embed.js",
+  "javascripts/toc-toggle.js",
+  "javascripts/pdf-export.js",
+]
+
+[project.theme]
+language = "es"
+features = [
+  "announce.dismiss", "content.code.annotate", "content.code.copy", "content.code.select",
+  "content.footnote.tooltips", "content.tabs.link", "content.tooltips", "navigation.footer",
+  "navigation.indexes", "navigation.instant", "navigation.instant.prefetch", "navigation.path",
+  "navigation.sections", "navigation.tabs", "navigation.tabs.sticky", "navigation.top",
+  "navigation.tracking", "search.highlight", "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Cambiar a modo claro"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Cambiar a modo oscuro"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Usar preferencia del sistema"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}

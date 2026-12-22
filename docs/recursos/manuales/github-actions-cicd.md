@@ -1,0 +1,33 @@
+---
+hide:
+  - navigation
+---
+
+# Manual de GitHub Actions CI/CD y GHCR
+
+```yaml
+name: CI/CD Despliegue DAW
+on:
+  push:
+    branches: [main]
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ejecutar pruebas
+        run: npm ci && npm test
+      - name: Login en GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+```
+
+---
+
+[:lucide-arrow-left: Volver a manuales adicionales](index.md)
